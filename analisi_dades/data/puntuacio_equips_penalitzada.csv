@@ -1,0 +1,339 @@
+year,era,constructorId,constructor_name,puntos_originales,puntos_ajustados,factor_penalizacion
+1994,Era de la Seguretat i l'Evolució Analògica,22,Benetton,103.0,53.527337760483114,0.5196828908784769
+1994,Era de la Seguretat i l'Evolució Analògica,3,Williams,118.0,76.20077705176956,0.6457692970488946
+1994,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,71.0,58.880499679270656,0.8293028123840938
+1994,Era de la Seguretat i l'Evolució Analògica,17,Jordan,28.0,19.093086935556713,0.6818959619841682
+1994,Era de la Seguretat i l'Evolució Analògica,25,Tyrrell,13.0,10.5625,0.8125
+1994,Era de la Seguretat i l'Evolució Analògica,15,Sauber,12.0,6.905362740059463,0.5754468950049553
+1994,Era de la Seguretat i l'Evolució Analògica,32,Team Lotus,0.0,0.0,1.0
+1994,Era de la Seguretat i l'Evolució Analògica,18,Minardi,5.0,3.125,0.625
+1994,Era de la Seguretat i l'Evolució Analògica,33,Larrousse,2.0,0.9687194226713118,0.4843597113356559
+1994,Era de la Seguretat i l'Evolució Analògica,27,Ligier,13.0,9.041906613169585,0.6955312779361219
+1994,Era de la Seguretat i l'Evolució Analògica,31,Simtek,0.0,0.0,1.0
+1994,Era de la Seguretat i l'Evolució Analògica,1,McLaren,42.0,31.619201899901725,0.7528381404738506
+1994,Era de la Seguretat i l'Evolució Analògica,29,Footwork,9.0,6.75,0.75
+1994,Era de la Seguretat i l'Evolució Analògica,30,Pacific,0.0,0.0,1.0
+1995,Era de la Seguretat i l'Evolució Analògica,22,Benetton,147.0,105.92647058823529,0.7205882352941176
+1995,Era de la Seguretat i l'Evolució Analògica,3,Williams,118.0,100.89855072463769,0.855072463768116
+1995,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,73.0,63.44047619047618,0.869047619047619
+1995,Era de la Seguretat i l'Evolució Analògica,1,McLaren,30.0,22.57982906603649,0.7526609688678829
+1995,Era de la Seguretat i l'Evolució Analògica,25,Tyrrell,5.0,2.5,0.5
+1995,Era de la Seguretat i l'Evolució Analògica,27,Ligier,24.0,17.117418788714645,0.7132257828631102
+1995,Era de la Seguretat i l'Evolució Analògica,30,Pacific,0.0,0.0,1.0
+1995,Era de la Seguretat i l'Evolució Analògica,28,Forti,0.0,0.0,1.0
+1995,Era de la Seguretat i l'Evolució Analògica,29,Footwork,5.0,1.9614047802963097,0.39228095605926194
+1995,Era de la Seguretat i l'Evolució Analògica,18,Minardi,1.0,0.35678917232533097,0.35678917232533097
+1995,Era de la Seguretat i l'Evolució Analògica,15,Sauber,18.0,10.65707238274185,0.5920595768189917
+1995,Era de la Seguretat i l'Evolució Analògica,17,Jordan,21.0,20.045454545454547,0.9545454545454546
+1995,Era de la Seguretat i l'Evolució Analògica,31,Simtek,0.0,0.0,1.0
+1996,Era de la Seguretat i l'Evolució Analògica,3,Williams,175.0,157.86082474226805,0.9020618556701031
+1996,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,70.0,41.52542372881356,0.5932203389830508
+1996,Era de la Seguretat i l'Evolució Analògica,22,Benetton,68.0,49.19148936170213,0.723404255319149
+1996,Era de la Seguretat i l'Evolució Analògica,1,McLaren,49.0,38.725806451612904,0.7903225806451613
+1996,Era de la Seguretat i l'Evolució Analògica,25,Tyrrell,5.0,2.5,0.5
+1996,Era de la Seguretat i l'Evolució Analògica,27,Ligier,15.0,8.653846153846153,0.5769230769230769
+1996,Era de la Seguretat i l'Evolució Analògica,15,Sauber,11.0,8.642857142857142,0.7857142857142857
+1996,Era de la Seguretat i l'Evolució Analògica,29,Footwork,1.0,0.5,0.5
+1996,Era de la Seguretat i l'Evolució Analògica,18,Minardi,0.0,0.0,1.0
+1996,Era de la Seguretat i l'Evolució Analògica,17,Jordan,22.0,17.285714285714285,0.7857142857142857
+1996,Era de la Seguretat i l'Evolució Analògica,28,Forti,0.0,0.0,1.0
+1997,Era de la Seguretat i l'Evolució Analògica,1,McLaren,63.0,55.125,0.875
+1997,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,102.0,66.6923076923077,0.6538461538461539
+1997,Era de la Seguretat i l'Evolució Analògica,22,Benetton,67.0,60.33591713477452,0.9005360766384256
+1997,Era de la Seguretat i l'Evolució Analògica,20,Prost,21.0,10.271503667044177,0.48911922224019894
+1997,Era de la Seguretat i l'Evolució Analògica,15,Sauber,16.0,8.485140094447857,0.5303212559029911
+1997,Era de la Seguretat i l'Evolució Analògica,3,Williams,123.0,93.3888888888889,0.7592592592592593
+1997,Era de la Seguretat i l'Evolució Analògica,18,Minardi,0.0,0.0,1.0
+1997,Era de la Seguretat i l'Evolució Analògica,21,Arrows,9.0,5.7857142857142865,0.6428571428571429
+1997,Era de la Seguretat i l'Evolució Analògica,24,Stewart,6.0,3.0,0.5
+1997,Era de la Seguretat i l'Evolució Analògica,25,Tyrrell,2.0,1.0,0.5
+1997,Era de la Seguretat i l'Evolució Analògica,17,Jordan,33.0,27.224999999999998,0.825
+1997,Era de la Seguretat i l'Evolució Analògica,26,Lola,0.0,0.0,1.0
+1998,Era de la Seguretat i l'Evolució Analògica,1,McLaren,156.0,121.68,0.78
+1998,Era de la Seguretat i l'Evolució Analògica,3,Williams,38.0,34.38095238095238,0.9047619047619048
+1998,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,133.0,102.84302325581396,0.7732558139534884
+1998,Era de la Seguretat i l'Evolució Analògica,15,Sauber,10.0,5.555555555555555,0.5555555555555556
+1998,Era de la Seguretat i l'Evolució Analògica,22,Benetton,33.0,32.029411764705884,0.9705882352941176
+1998,Era de la Seguretat i l'Evolució Analògica,17,Jordan,34.0,28.9,0.85
+1998,Era de la Seguretat i l'Evolució Analògica,20,Prost,1.0,0.5,0.5
+1998,Era de la Seguretat i l'Evolució Analògica,25,Tyrrell,0.0,0.0,1.0
+1998,Era de la Seguretat i l'Evolució Analògica,21,Arrows,6.0,6.0,1.0
+1998,Era de la Seguretat i l'Evolució Analògica,18,Minardi,0.0,0.0,1.0
+1998,Era de la Seguretat i l'Evolució Analògica,24,Stewart,5.0,2.975595266068799,0.5951190532137598
+1999,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,128.0,99.89792738699474,0.7804525577108964
+1999,Era de la Seguretat i l'Evolució Analògica,17,Jordan,61.0,34.4537037037037,0.5648148148148148
+1999,Era de la Seguretat i l'Evolució Analògica,3,Williams,35.0,17.5,0.5
+1999,Era de la Seguretat i l'Evolució Analògica,22,Benetton,16.0,9.846153846153847,0.6153846153846154
+1999,Era de la Seguretat i l'Evolució Analògica,24,Stewart,36.0,30.857142857142854,0.8571428571428571
+1999,Era de la Seguretat i l'Evolució Analògica,21,Arrows,1.0,0.5,0.5
+1999,Era de la Seguretat i l'Evolució Analògica,16,BAR,0.0,0.0,1.0
+1999,Era de la Seguretat i l'Evolució Analògica,18,Minardi,1.0,0.5,0.5
+1999,Era de la Seguretat i l'Evolució Analògica,15,Sauber,5.0,4.166666666666667,0.8333333333333334
+1999,Era de la Seguretat i l'Evolució Analògica,20,Prost,9.0,5.7857142857142865,0.6428571428571429
+1999,Era de la Seguretat i l'Evolució Analògica,1,McLaren,124.0,101.15789473684211,0.8157894736842105
+2000,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,170.0,133.7962962962963,0.7870370370370371
+2000,Era de la Seguretat i l'Evolució Analògica,3,Williams,36.0,27.0,0.75
+2000,Era de la Seguretat i l'Evolució Analògica,16,BAR,20.0,11.764705882352942,0.5882352941176471
+2000,Era de la Seguretat i l'Evolució Analògica,22,Benetton,20.0,11.11111111111111,0.5555555555555556
+2000,Era de la Seguretat i l'Evolució Analògica,18,Minardi,0.0,0.0,1.0
+2000,Era de la Seguretat i l'Evolució Analògica,20,Prost,0.0,0.0,1.0
+2000,Era de la Seguretat i l'Evolució Analògica,15,Sauber,6.0,3.0,0.5
+2000,Era de la Seguretat i l'Evolució Analògica,17,Jordan,17.0,13.136363636363637,0.7727272727272727
+2000,Era de la Seguretat i l'Evolució Analògica,1,McLaren,162.0,147.43820224719101,0.9101123595505618
+2000,Era de la Seguretat i l'Evolució Analògica,21,Arrows,7.0,4.8999999999999995,0.7
+2000,Era de la Seguretat i l'Evolució Analògica,19,Jaguar,4.0,1.941125496954281,0.48528137423857026
+2001,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,179.0,130.2479674796748,0.7276422764227642
+2001,Era de la Seguretat i l'Evolució Analògica,1,McLaren,102.0,80.03076923076922,0.7846153846153846
+2001,Era de la Seguretat i l'Evolució Analògica,15,Sauber,21.0,18.375,0.875
+2001,Era de la Seguretat i l'Evolució Analògica,17,Jordan,19.0,13.624355645865009,0.7170713497823689
+2001,Era de la Seguretat i l'Evolució Analògica,16,BAR,17.0,12.041666666666666,0.7083333333333333
+2001,Era de la Seguretat i l'Evolució Analògica,19,Jaguar,9.0,6.321737350727352,0.702415261191928
+2001,Era de la Seguretat i l'Evolució Analògica,20,Prost,4.0,1.6992307237087683,0.42480768092719207
+2001,Era de la Seguretat i l'Evolució Analògica,21,Arrows,1.0,0.5,0.5
+2001,Era de la Seguretat i l'Evolució Analògica,18,Minardi,0.0,0.0,1.0
+2001,Era de la Seguretat i l'Evolució Analògica,22,Benetton,10.0,6.25,0.625
+2001,Era de la Seguretat i l'Evolució Analògica,3,Williams,80.0,65.30612244897958,0.8163265306122448
+2002,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,221.0,169.58680555555554,0.767361111111111
+2002,Era de la Seguretat i l'Evolució Analògica,3,Williams,92.0,84.64,0.92
+2002,Era de la Seguretat i l'Evolució Analògica,1,McLaren,65.0,51.52439024390244,0.7926829268292683
+2002,Era de la Seguretat i l'Evolució Analògica,19,Jaguar,8.0,4.0,0.5
+2002,Era de la Seguretat i l'Evolució Analògica,18,Minardi,2.0,1.031280577328688,0.515640288664344
+2002,Era de la Seguretat i l'Evolució Analògica,7,Toyota,2.0,1.0,0.5
+2002,Era de la Seguretat i l'Evolució Analògica,16,BAR,7.0,6.125,0.875
+2002,Era de la Seguretat i l'Evolució Analògica,21,Arrows,2.0,1.0,0.5
+2002,Era de la Seguretat i l'Evolució Analògica,17,Jordan,9.0,5.7857142857142865,0.6428571428571429
+2002,Era de la Seguretat i l'Evolució Analògica,4,Renault,23.0,18.892857142857146,0.8214285714285715
+2002,Era de la Seguretat i l'Evolució Analògica,15,Sauber,11.0,8.45171273060906,0.7683375209644601
+2003,Era de la Seguretat i l'Evolució Analògica,1,McLaren,142.0,110.79120879120879,0.7802197802197802
+2003,Era de la Seguretat i l'Evolució Analògica,3,Williams,144.0,126.4287490541293,0.8779774239870091
+2003,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,158.0,134.21505376344086,0.8494623655913979
+2003,Era de la Seguretat i l'Evolució Analògica,4,Renault,88.0,70.4,0.8
+2003,Era de la Seguretat i l'Evolució Analògica,15,Sauber,19.0,13.884615384615383,0.7307692307692307
+2003,Era de la Seguretat i l'Evolució Analògica,16,BAR,26.0,15.968247341879762,0.6141633593030678
+2003,Era de la Seguretat i l'Evolució Analògica,18,Minardi,0.0,0.0,1.0
+2003,Era de la Seguretat i l'Evolució Analògica,17,Jordan,13.0,7.037860546069966,0.5413738881592282
+2003,Era de la Seguretat i l'Evolució Analògica,19,Jaguar,18.0,9.491191795245836,0.5272884330692131
+2003,Era de la Seguretat i l'Evolució Analògica,7,Toyota,16.0,12.8,0.8
+2004,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,262.0,231.90540540540542,0.8851351351351352
+2004,Era de la Seguretat i l'Evolució Analògica,4,Renault,105.0,80.55362932028069,0.7671774220979114
+2004,Era de la Seguretat i l'Evolució Analògica,3,Williams,88.0,64.4329500837942,0.7321926145885704
+2004,Era de la Seguretat i l'Evolució Analògica,16,BAR,119.0,83.3,0.7
+2004,Era de la Seguretat i l'Evolució Analògica,1,McLaren,69.0,52.900000000000006,0.7666666666666667
+2004,Era de la Seguretat i l'Evolució Analògica,15,Sauber,34.0,26.27272727272727,0.7727272727272726
+2004,Era de la Seguretat i l'Evolució Analògica,19,Jaguar,10.0,7.142857142857143,0.7142857142857143
+2004,Era de la Seguretat i l'Evolució Analògica,7,Toyota,9.0,5.905756597676406,0.6561951775196007
+2004,Era de la Seguretat i l'Evolució Analògica,17,Jordan,5.0,2.4072800445906504,0.48145600891813006
+2004,Era de la Seguretat i l'Evolució Analògica,18,Minardi,1.0,0.5,0.5
+2005,Era de la Seguretat i l'Evolució Analògica,4,Renault,191.0,137.14661654135338,0.7180451127819548
+2005,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,100.0,80.64516129032258,0.8064516129032258
+2005,Era de la Seguretat i l'Evolució Analògica,9,Red Bull,34.0,23.827432198124622,0.7008068293566065
+2005,Era de la Seguretat i l'Evolució Analògica,3,Williams,66.0,50.73404420262249,0.7686976394336741
+2005,Era de la Seguretat i l'Evolució Analògica,1,McLaren,182.0,146.19348902479783,0.8032609287076804
+2005,Era de la Seguretat i l'Evolució Analògica,7,Toyota,88.0,75.08769332800208,0.8532692423636599
+2005,Era de la Seguretat i l'Evolució Analògica,15,Sauber,20.0,18.18181818181818,0.909090909090909
+2005,Era de la Seguretat i l'Evolució Analògica,16,BAR,38.0,19.51305572951294,0.5135014665661299
+2005,Era de la Seguretat i l'Evolució Analògica,17,Jordan,12.0,10.285714285714285,0.8571428571428571
+2005,Era de la Seguretat i l'Evolució Analògica,18,Minardi,7.0,4.556534800619446,0.6509335429456352
+2006,Era de la Seguretat i l'Evolució Analògica,4,Renault,206.0,158.34328358208955,0.7686567164179104
+2006,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,201.0,166.94628099173553,0.8305785123966942
+2006,Era de la Seguretat i l'Evolució Analògica,1,McLaren,110.0,92.93288775678286,0.8448444341525715
+2006,Era de la Seguretat i l'Evolució Analògica,11,Honda,86.0,66.03571428571428,0.7678571428571428
+2006,Era de la Seguretat i l'Evolució Analògica,3,Williams,11.0,8.642857142857142,0.7857142857142857
+2006,Era de la Seguretat i l'Evolució Analògica,9,Red Bull,16.0,9.12119999258276,0.5700749995364225
+2006,Era de la Seguretat i l'Evolució Analògica,5,Toro Rosso,1.0,0.5,0.5
+2006,Era de la Seguretat i l'Evolució Analògica,2,BMW Sauber,36.0,27.469068749616874,0.7630296874893576
+2006,Era de la Seguretat i l'Evolució Analògica,7,Toyota,35.0,30.625,0.875
+2006,Era de la Seguretat i l'Evolució Analògica,13,MF1,0.0,0.0,1.0
+2006,Era de la Seguretat i l'Evolució Analògica,8,Super Aguri,0.0,0.0,1.0
+2006,Era de la Seguretat i l'Evolució Analògica,14,Spyker MF1,0.0,0.0,1.0
+2007,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,204.0,189.16363636363636,0.9272727272727272
+2007,Era de la Seguretat i l'Evolució Analògica,1,McLaren,218.0,218.0,1.0
+2007,Era de la Seguretat i l'Evolució Analògica,2,BMW Sauber,101.0,82.5861931225876,0.8176850804216594
+2007,Era de la Seguretat i l'Evolució Analògica,4,Renault,51.0,43.35,0.85
+2007,Era de la Seguretat i l'Evolució Analògica,3,Williams,33.0,26.320835151309158,0.7976010651911866
+2007,Era de la Seguretat i l'Evolució Analògica,7,Toyota,13.0,10.5625,0.8125
+2007,Era de la Seguretat i l'Evolució Analògica,11,Honda,6.0,3.0,0.5
+2007,Era de la Seguretat i l'Evolució Analògica,8,Super Aguri,4.0,2.0,0.5
+2007,Era de la Seguretat i l'Evolució Analògica,9,Red Bull,24.0,20.571428571428573,0.8571428571428572
+2007,Era de la Seguretat i l'Evolució Analògica,5,Toro Rosso,8.0,3.8357892914261233,0.4794736614282654
+2007,Era de la Seguretat i l'Evolució Analògica,12,Spyker,1.0,0.5,0.5
+2008,Era de la Seguretat i l'Evolució Analògica,1,McLaren,151.0,116.33163265306123,0.7704081632653061
+2008,Era de la Seguretat i l'Evolució Analògica,2,BMW Sauber,135.0,121.49999999999999,0.8999999999999999
+2008,Era de la Seguretat i l'Evolució Analògica,3,Williams,26.0,19.88235294117647,0.7647058823529412
+2008,Era de la Seguretat i l'Evolució Analògica,4,Renault,80.0,52.45901639344262,0.6557377049180327
+2008,Era de la Seguretat i l'Evolució Analògica,5,Toro Rosso,39.0,21.728571428571428,0.5571428571428572
+2008,Era de la Seguretat i l'Evolució Analògica,6,Ferrari,172.0,152.49484536082474,0.8865979381443299
+2008,Era de la Seguretat i l'Evolució Analògica,7,Toyota,56.0,50.58064516129032,0.9032258064516129
+2008,Era de la Seguretat i l'Evolució Analògica,8,Super Aguri,0.0,0.0,1.0
+2008,Era de la Seguretat i l'Evolució Analògica,9,Red Bull,29.0,20.023809523809522,0.6904761904761905
+2008,Era de la Seguretat i l'Evolució Analògica,10,Force India,0.0,0.0,1.0
+2008,Era de la Seguretat i l'Evolució Analògica,11,Honda,14.0,8.909090909090908,0.6363636363636364
+2009,Era de l'Eficiència Aerodinàmica,23,Brawn,172.0,155.70526315789473,0.9052631578947369
+2009,Era de l'Eficiència Aerodinàmica,7,Toyota,59.5,54.41994176142986,0.9146208699399977
+2009,Era de l'Eficiència Aerodinàmica,4,Renault,26.0,13.0,0.5
+2009,Era de l'Eficiència Aerodinàmica,3,Williams,34.5,17.25,0.5
+2009,Era de l'Eficiència Aerodinàmica,5,Toro Rosso,8.0,4.997110381640369,0.6246387977050462
+2009,Era de l'Eficiència Aerodinàmica,10,Force India,13.0,8.088002758042094,0.6221540583109303
+2009,Era de l'Eficiència Aerodinàmica,2,BMW Sauber,36.0,34.10526315789473,0.9473684210526315
+2009,Era de l'Eficiència Aerodinàmica,9,Red Bull,153.5,140.2514880952381,0.9136904761904762
+2009,Era de l'Eficiència Aerodinàmica,6,Ferrari,70.0,45.883886118585245,0.6554840874083606
+2009,Era de l'Eficiència Aerodinàmica,1,McLaren,71.0,51.43877551020408,0.7244897959183674
+2010,Era de l'Eficiència Aerodinàmica,6,Ferrari,396.0,311.1428571428571,0.7857142857142857
+2010,Era de l'Eficiència Aerodinàmica,1,McLaren,454.0,429.4083333333333,0.9458333333333333
+2010,Era de l'Eficiència Aerodinàmica,9,Red Bull,498.0,484.3828125,0.97265625
+2010,Era de l'Eficiència Aerodinàmica,131,Mercedes,214.0,161.25352112676057,0.7535211267605634
+2010,Era de l'Eficiència Aerodinàmica,10,Force India,68.0,49.191489361702125,0.7234042553191489
+2010,Era de l'Eficiència Aerodinàmica,3,Williams,69.0,50.648936170212764,0.7340425531914894
+2010,Era de l'Eficiència Aerodinàmica,4,Renault,163.0,97.68014705882352,0.5992647058823529
+2010,Era de l'Eficiència Aerodinàmica,5,Toro Rosso,13.0,10.562500000000002,0.8125000000000001
+2010,Era de l'Eficiència Aerodinàmica,205,Lotus,0.0,0.0,1.0
+2010,Era de l'Eficiència Aerodinàmica,15,Sauber,44.0,29.34026383233346,0.6668241780075786
+2010,Era de l'Eficiència Aerodinàmica,164,HRT,0.0,0.0,1.0
+2010,Era de l'Eficiència Aerodinàmica,166,Virgin,0.0,0.0,1.0
+2011,Era de l'Eficiència Aerodinàmica,9,Red Bull,650.0,538.9030612244898,0.8290816326530612
+2011,Era de l'Eficiència Aerodinàmica,1,McLaren,497.0,457.4240740740741,0.9203703703703704
+2011,Era de l'Eficiència Aerodinàmica,4,Renault,73.0,48.1381657732531,0.6594269284007274
+2011,Era de l'Eficiència Aerodinàmica,6,Ferrari,375.0,273.5894941634241,0.7295719844357976
+2011,Era de l'Eficiència Aerodinàmica,5,Toro Rosso,41.0,32.32692307692307,0.7884615384615384
+2011,Era de l'Eficiència Aerodinàmica,10,Force India,69.0,56.67857142857142,0.8214285714285714
+2011,Era de l'Eficiència Aerodinàmica,205,Lotus,0.0,0.0,1.0
+2011,Era de l'Eficiència Aerodinàmica,166,Virgin,0.0,0.0,1.0
+2011,Era de l'Eficiència Aerodinàmica,3,Williams,5.0,3.125,0.625
+2011,Era de l'Eficiència Aerodinàmica,131,Mercedes,165.0,152.9494382022472,0.9269662921348315
+2011,Era de l'Eficiència Aerodinàmica,15,Sauber,44.0,31.912087912087912,0.7252747252747253
+2011,Era de l'Eficiència Aerodinàmica,164,HRT,0.0,0.0,1.0
+2012,Era de l'Eficiència Aerodinàmica,1,McLaren,378.0,376.01052631578943,0.994736842105263
+2012,Era de l'Eficiència Aerodinàmica,9,Red Bull,460.0,376.5124555160142,0.8185053380782917
+2012,Era de l'Eficiència Aerodinàmica,6,Ferrari,400.0,287.76978417266184,0.7194244604316546
+2012,Era de l'Eficiència Aerodinàmica,15,Sauber,126.0,120.27272727272728,0.9545454545454546
+2012,Era de l'Eficiència Aerodinàmica,208,Lotus F1,303.0,219.488025508311,0.7243829224696733
+2012,Era de l'Eficiència Aerodinàmica,5,Toro Rosso,26.0,21.125,0.8125
+2012,Era de l'Eficiència Aerodinàmica,10,Force India,109.0,94.29365079365078,0.865079365079365
+2012,Era de l'Eficiència Aerodinàmica,131,Mercedes,142.0,108.40860215053762,0.7634408602150536
+2012,Era de l'Eficiència Aerodinàmica,3,Williams,76.0,64.17777777777778,0.8444444444444444
+2012,Era de l'Eficiència Aerodinàmica,206,Marussia,0.0,0.0,1.0
+2012,Era de l'Eficiència Aerodinàmica,207,Caterham,0.0,0.0,1.0
+2012,Era de l'Eficiència Aerodinàmica,164,HRT,0.0,0.0,1.0
+2013,Era de l'Eficiència Aerodinàmica,208,Lotus F1,315.0,237.7355038752798,0.7547158853183485
+2013,Era de l'Eficiència Aerodinàmica,6,Ferrari,354.0,258.91735537190084,0.731404958677686
+2013,Era de l'Eficiència Aerodinàmica,9,Red Bull,596.0,447.37531486146094,0.7506297229219143
+2013,Era de l'Eficiència Aerodinàmica,131,Mercedes,360.0,342.8571428571429,0.9523809523809524
+2013,Era de l'Eficiència Aerodinàmica,10,Force India,77.0,61.76041666666667,0.8020833333333334
+2013,Era de l'Eficiència Aerodinàmica,1,McLaren,122.0,101.94520547945207,0.8356164383561645
+2013,Era de l'Eficiència Aerodinàmica,5,Toro Rosso,33.0,27.225,0.8250000000000001
+2013,Era de l'Eficiència Aerodinàmica,15,Sauber,57.0,31.85294117647059,0.5588235294117647
+2013,Era de l'Eficiència Aerodinàmica,3,Williams,5.0,3.125,0.625
+2013,Era de l'Eficiència Aerodinàmica,206,Marussia,0.0,0.0,1.0
+2013,Era de l'Eficiència Aerodinàmica,207,Caterham,0.0,0.0,1.0
+2014,Era Híbrida Inicial,131,Mercedes,701.0,639.8450520833333,0.9127604166666666
+2014,Era Híbrida Inicial,1,McLaren,181.0,130.00396825396825,0.7182539682539683
+2014,Era Híbrida Inicial,6,Ferrari,216.0,144.8944099378882,0.6708074534161491
+2014,Era Híbrida Inicial,3,Williams,320.0,275.26881720430106,0.8602150537634409
+2014,Era Híbrida Inicial,10,Force India,155.0,125.13020833333333,0.8072916666666666
+2014,Era Híbrida Inicial,5,Toro Rosso,30.0,20.454545454545453,0.6818181818181818
+2014,Era Híbrida Inicial,15,Sauber,0.0,0.0,1.0
+2014,Era Híbrida Inicial,206,Marussia,2.0,0.9838667696593351,0.49193338482966753
+2014,Era Híbrida Inicial,208,Lotus F1,10.0,6.25,0.625
+2014,Era Híbrida Inicial,207,Caterham,0.0,0.0,1.0
+2014,Era Híbrida Inicial,9,Red Bull,405.0,344.5903361344537,0.8508403361344536
+2015,Era Híbrida Inicial,131,Mercedes,703.0,648.5682414698163,0.9225721784776902
+2015,Era Híbrida Inicial,6,Ferrari,428.0,329.46762589928056,0.7697841726618705
+2015,Era Híbrida Inicial,3,Williams,257.0,242.82720588235293,0.9448529411764706
+2015,Era Híbrida Inicial,15,Sauber,36.0,24.0,0.6666666666666666
+2015,Era Híbrida Inicial,9,Red Bull,187.0,184.04736842105265,0.9842105263157895
+2015,Era Híbrida Inicial,10,Force India,136.0,118.56410256410255,0.8717948717948717
+2015,Era Híbrida Inicial,5,Toro Rosso,67.0,45.80612244897959,0.6836734693877551
+2015,Era Híbrida Inicial,1,McLaren,27.0,21.957594280783006,0.8132442326215928
+2015,Era Híbrida Inicial,208,Lotus F1,78.0,59.64705882352941,0.7647058823529412
+2015,Era Híbrida Inicial,209,Manor Marussia,0.0,0.0,1.0
+2016,Era Híbrida Inicial,131,Mercedes,765.0,760.0324675324675,0.9935064935064934
+2016,Era Híbrida Inicial,6,Ferrari,398.0,373.59433962264154,0.9386792452830189
+2016,Era Híbrida Inicial,9,Red Bull,468.0,397.8559667154084,0.8501195869987359
+2016,Era Híbrida Inicial,3,Williams,138.0,112.02352941176471,0.8117647058823529
+2016,Era Híbrida Inicial,210,Haas F1 Team,29.0,14.5,0.5
+2016,Era Híbrida Inicial,10,Force India,173.0,148.16336633663366,0.8564356435643564
+2016,Era Híbrida Inicial,5,Toro Rosso,63.0,36.55556563771508,0.580247073614525
+2016,Era Híbrida Inicial,4,Renault,8.0,4.571428571428571,0.5714285714285714
+2016,Era Híbrida Inicial,1,McLaren,76.0,51.728692647400976,0.6806406927289602
+2016,Era Híbrida Inicial,15,Sauber,2.0,1.0,0.5
+2016,Era Híbrida Inicial,209,Manor Marussia,1.0,0.5,0.5
+2017,Era de la Màxima Càrrega Aerodinàmica,6,Ferrari,522.0,429.7854889589905,0.8233438485804416
+2017,Era de la Màxima Càrrega Aerodinàmica,131,Mercedes,668.0,614.633608815427,0.9201101928374656
+2017,Era de la Màxima Càrrega Aerodinàmica,9,Red Bull,368.0,338.55999999999995,0.9199999999999999
+2017,Era de la Màxima Càrrega Aerodinàmica,3,Williams,83.0,70.82351473493443,0.8532953582522221
+2017,Era de la Màxima Càrrega Aerodinàmica,10,Force India,187.0,174.845,0.9349999999999999
+2017,Era de la Màxima Càrrega Aerodinàmica,5,Toro Rosso,53.0,26.02533402846043,0.4910440382728383
+2017,Era de la Màxima Càrrega Aerodinàmica,4,Renault,57.0,36.86651011362087,0.646780879186331
+2017,Era de la Màxima Càrrega Aerodinàmica,15,Sauber,5.0,2.374685927665499,0.47493718553309977
+2017,Era de la Màxima Càrrega Aerodinàmica,1,McLaren,30.0,24.447686234053915,0.8149228744684638
+2017,Era de la Màxima Càrrega Aerodinàmica,210,Haas F1 Team,47.0,39.44642857142858,0.8392857142857144
+2018,Era de la Màxima Càrrega Aerodinàmica,6,Ferrari,571.0,509.43906250000003,0.8921875
+2018,Era de la Màxima Càrrega Aerodinàmica,131,Mercedes,655.0,525.7659313725491,0.8026960784313726
+2018,Era de la Màxima Càrrega Aerodinàmica,9,Red Bull,419.0,352.53212851405624,0.8413654618473896
+2018,Era de la Màxima Càrrega Aerodinàmica,1,McLaren,62.0,38.44,0.62
+2018,Era de la Màxima Càrrega Aerodinàmica,4,Renault,122.0,107.85507246376812,0.8840579710144928
+2018,Era de la Màxima Càrrega Aerodinàmica,10,Force India,111.0,99.36290322580645,0.8951612903225806
+2018,Era de la Màxima Càrrega Aerodinàmica,15,Sauber,48.0,29.538461538461533,0.6153846153846153
+2018,Era de la Màxima Càrrega Aerodinàmica,3,Williams,7.0,4.083333333333334,0.5833333333333334
+2018,Era de la Màxima Càrrega Aerodinàmica,5,Toro Rosso,33.0,18.77586206896552,0.5689655172413793
+2018,Era de la Màxima Càrrega Aerodinàmica,210,Haas F1 Team,93.0,77.22321428571428,0.8303571428571428
+2019,Era de la Màxima Càrrega Aerodinàmica,131,Mercedes,739.0,661.1634382566585,0.8946731234866827
+2019,Era de la Màxima Càrrega Aerodinàmica,9,Red Bull,417.0,308.46993772178826,0.7397360616829455
+2019,Era de la Màxima Càrrega Aerodinàmica,6,Ferrari,504.0,481.0909090909091,0.9545454545454546
+2019,Era de la Màxima Càrrega Aerodinàmica,210,Haas F1 Team,28.0,19.599999999999998,0.7
+2019,Era de la Màxima Càrrega Aerodinàmica,4,Renault,91.0,76.67592592592594,0.8425925925925927
+2019,Era de la Màxima Càrrega Aerodinàmica,51,Alfa Romeo,57.0,37.77906976744186,0.6627906976744187
+2019,Era de la Màxima Càrrega Aerodinàmica,211,Racing Point,73.0,51.24038461538461,0.7019230769230769
+2019,Era de la Màxima Càrrega Aerodinàmica,5,Toro Rosso,85.0,60.47920960832914,0.7115201130391664
+2019,Era de la Màxima Càrrega Aerodinàmica,1,McLaren,145.0,109.50520833333334,0.7552083333333334
+2019,Era de la Màxima Càrrega Aerodinàmica,3,Williams,1.0,0.5,0.5
+2020,Era de la Màxima Càrrega Aerodinàmica,131,Mercedes,573.0,444.745852903699,0.7761707729558447
+2020,Era de la Màxima Càrrega Aerodinàmica,6,Ferrari,131.0,87.5561224489796,0.6683673469387755
+2020,Era de la Màxima Càrrega Aerodinàmica,1,McLaren,202.0,194.3047619047619,0.9619047619047619
+2020,Era de la Màxima Càrrega Aerodinàmica,211,Racing Point,210.0,159.5767505246412,0.7598892882125772
+2020,Era de la Màxima Càrrega Aerodinàmica,213,AlphaTauri,107.0,76.32666666666665,0.7133333333333333
+2020,Era de la Màxima Càrrega Aerodinàmica,4,Renault,181.0,137.65126050420167,0.7605042016806722
+2020,Era de la Màxima Càrrega Aerodinàmica,51,Alfa Romeo,8.0,8.0,1.0
+2020,Era de la Màxima Càrrega Aerodinàmica,3,Williams,0.0,0.0,1.0
+2020,Era de la Màxima Càrrega Aerodinàmica,9,Red Bull,319.0,237.75934579439254,0.7453271028037384
+2020,Era de la Màxima Càrrega Aerodinàmica,210,Haas F1 Team,3.0,2.028127616580477,0.676042538860159
+2021,Era de la Màxima Càrrega Aerodinàmica,131,Mercedes,604.5,473.95622568093387,0.7840466926070039
+2021,Era de la Màxima Càrrega Aerodinàmica,9,Red Bull,578.5,430.71074646074646,0.7445302445302445
+2021,Era de la Màxima Càrrega Aerodinàmica,214,Alpine F1 Team,155.0,148.30246913580248,0.9567901234567903
+2021,Era de la Màxima Càrrega Aerodinàmica,117,Aston Martin,77.0,68.94186046511628,0.8953488372093024
+2021,Era de la Màxima Càrrega Aerodinàmica,6,Ferrari,322.5,318.0619266055046,0.9862385321100917
+2021,Era de la Màxima Càrrega Aerodinàmica,1,McLaren,274.0,234.6125,0.8562500000000001
+2021,Era de la Màxima Càrrega Aerodinàmica,213,AlphaTauri,142.0,91.65454545454544,0.6454545454545454
+2021,Era de la Màxima Càrrega Aerodinàmica,51,Alfa Romeo,13.0,7.931805671668455,0.6101388978206503
+2021,Era de la Màxima Càrrega Aerodinàmica,210,Haas F1 Team,0.0,0.0,1.0
+2021,Era de la Màxima Càrrega Aerodinàmica,3,Williams,23.0,16.53125,0.71875
+2022,Era del Nou Efecte Terra,6,Ferrari,519.0,462.81958762886603,0.8917525773195877
+2022,Era del Nou Efecte Terra,131,Mercedes,495.0,467.60496183206106,0.9446564885496184
+2022,Era del Nou Efecte Terra,210,Haas F1 Team,33.0,25.928571428571427,0.7857142857142857
+2022,Era del Nou Efecte Terra,51,Alfa Romeo,53.0,29.88297872340426,0.5638297872340426
+2022,Era del Nou Efecte Terra,214,Alpine F1 Team,170.0,162.35955056179773,0.9550561797752808
+2022,Era del Nou Efecte Terra,213,AlphaTauri,35.0,26.630434782608692,0.7608695652173912
+2022,Era del Nou Efecte Terra,117,Aston Martin,55.0,37.72044436580878,0.6858262611965232
+2022,Era del Nou Efecte Terra,3,Williams,8.0,3.138720787609799,0.39234009845122486
+2022,Era del Nou Efecte Terra,1,McLaren,150.0,96.98275862068965,0.646551724137931
+2022,Era del Nou Efecte Terra,9,Red Bull,724.0,605.2840646651271,0.836027713625866
+2023,Era del Nou Efecte Terra,9,Red Bull,790.0,588.7735849056603,0.7452830188679245
+2023,Era del Nou Efecte Terra,117,Aston Martin,266.0,178.67676767676767,0.6717171717171717
+2023,Era del Nou Efecte Terra,6,Ferrari,363.0,356.13243243243244,0.9810810810810812
+2023,Era del Nou Efecte Terra,131,Mercedes,374.0,322.29493087557603,0.8617511520737328
+2023,Era del Nou Efecte Terra,51,Alfa Romeo,16.0,12.799999999999999,0.7999999999999999
+2023,Era del Nou Efecte Terra,214,Alpine F1 Team,110.0,108.03571428571429,0.9821428571428572
+2023,Era del Nou Efecte Terra,3,Williams,26.0,13.52,0.52
+2023,Era del Nou Efecte Terra,213,AlphaTauri,22.0,13.821199629075736,0.6282363467761698
+2023,Era del Nou Efecte Terra,210,Haas F1 Team,9.0,6.750000000000001,0.7500000000000001
+2023,Era del Nou Efecte Terra,1,McLaren,266.0,192.2717391304348,0.7228260869565218
+2024,Era del Nou Efecte Terra,9,Red Bull,537.0,361.3646616541354,0.6729323308270677
+2024,Era del Nou Efecte Terra,6,Ferrari,595.0,532.839460954589,0.8955285058060318
+2024,Era del Nou Efecte Terra,131,Mercedes,433.0,414.7986725663717,0.9579646017699115
+2024,Era del Nou Efecte Terra,1,McLaren,609.0,539.0712209302326,0.8851744186046512
+2024,Era del Nou Efecte Terra,117,Aston Martin,94.0,63.11428571428572,0.6714285714285715
+2024,Era del Nou Efecte Terra,15,Sauber,4.0,2.0,0.5
+2024,Era del Nou Efecte Terra,210,Haas F1 Team,51.0,36.105480492714506,0.7079505978963628
+2024,Era del Nou Efecte Terra,215,RB F1 Team,40.0,27.370472080623184,0.6842618020155796
+2024,Era del Nou Efecte Terra,3,Williams,17.0,10.27900759642422,0.604647505672013
+2024,Era del Nou Efecte Terra,214,Alpine F1 Team,63.0,48.817383679377244,0.774879106021861
